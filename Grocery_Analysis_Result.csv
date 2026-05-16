@@ -1,0 +1,991 @@
+Product_Name,Current_Stock_Value,Predicted_Stock_Value,Inventory_Turnover_Rate,Top_Sales_Product,Low_Sales_Product
+Sushi Rice,99.0,414.0,19.0,False,False
+Arabica Coffee,900.0,940.0,1.0,False,False
+Black Rice,180.0,678.0,34.0,False,False
+Long Grain Rice,18.0,111.0,99.0,False,False
+Plum,148.0,444.0,25.0,False,False
+All-Purpose Flour,96.25,120.75,62.0,False,False
+Corn Oil,240.0,280.0,13.0,False,False
+Egg (Goose),110.0,152.5,91.0,False,False
+Greek Yogurt,273.0,306.0,90.0,False,False
+Egg (Duck),43.0,58.0,69.0,False,False
+Long Grain Rice,99.2,244.8,42.0,True,False
+White Sugar,182.0,194.0,20.0,False,False
+Rye Bread,78.0,171.0,41.0,False,False
+Plum,380.0,684.0,5.0,False,False
+Strawberries,324.0,420.0,97.0,False,False
+Feta Cheese,658.0,763.0,24.0,False,True
+Bread Flour,40.5,172.5,13.0,False,False
+Swiss Cheese,392.0,600.0,61.0,False,False
+Arabica Coffee,1100.0,2780.0,84.0,False,False
+White Sugar,130.0,294.0,11.0,False,False
+Spinach,180.0,427.5,32.0,False,False
+Trout,588.0,1164.0,62.0,False,False
+Green Beans,162.0,218.0,85.0,False,False
+Cabbage,88.0,143.0,63.0,False,False
+Parmesan Cheese,756.0,1776.0,71.0,False,False
+Raw Sugar,46.5,166.5,78.0,False,False
+Egg (Quail),77.6,142.4,18.0,False,False
+Mushrooms,432.0,666.0,57.0,False,False
+Oatmeal Biscuit,80.0,240.0,98.0,False,False
+Pear,346.5,369.0,62.0,False,False
+Cucumber,33.25,159.25,81.0,False,False
+Pineapple,63.0,140.0,32.0,False,False
+Olive Oil,282.0,720.0,51.0,False,False
+Herbal Tea,2310.0,4560.0,37.0,False,False
+Haddock,414.0,1071.0,57.0,False,False
+Onion,78.0,224.0,2.0,False,False
+Sushi Rice,337.5,787.5,18.0,False,False
+Pineapple,165.6,300.15,50.0,False,False
+Zucchini,152.5,217.5,84.0,False,False
+Short Grain Rice,180.0,435.0,9.0,False,False
+Mango,120.0,375.0,15.0,False,False
+Lemon,27.6,138.0,4.0,False,False
+Black Coffee,1260.0,2580.0,34.0,False,False
+Butter,153.0,363.0,21.0,False,False
+Multigrain Bread,227.5,357.0,70.0,False,False
+Long Grain Rice,100.5,148.5,42.0,False,False
+Bread Flour,21.0,127.5,22.0,False,False
+Kiwi,270.0,636.0,34.0,False,False
+Mango,460.0,525.0,75.0,False,False
+Sourdough Bread,164.0,524.0,65.0,False,False
+Short Grain Rice,184.5,535.5,75.0,False,False
+Orange,255.0,468.0,72.0,False,False
+Pineapple,149.6,435.2,68.0,False,False
+White Bread,230.0,440.0,31.0,False,False
+Green Coffee,744.0,960.0,36.0,False,False
+Zucchini,65.0,220.0,86.0,False,False
+Sourdough Bread,265.5,292.5,3.0,False,False
+Orange,255.2,432.1,35.0,False,False
+Sardines,546.0,840.0,63.0,False,False
+Olive Oil,168.0,336.0,25.0,False,False
+Carrot,76.5,223.5,95.0,False,False
+Black Tea,230.0,610.0,96.0,False,False
+Pear,364.9,671.95,78.0,False,False
+Olive Oil,600.0,756.0,9.0,False,False
+Ricotta Cheese,306.0,834.0,59.0,False,False
+Black Coffee,915.0,1350.0,6.0,False,False
+White Tea,2475.0,2725.0,70.0,False,False
+Cucumber,23.4,203.4,32.0,False,False
+Mozzarella Cheese,315.0,840.0,5.0,False,False
+Broccoli,292.0,476.0,67.0,False,False
+Eggplant,117.0,132.0,98.0,False,False
+Trout,348.0,1500.0,52.0,False,False
+Heavy Cream,48.0,340.0,35.0,False,False
+Bell Pepper,427.2,747.6,100.0,False,False
+Onion,70.0,218.0,32.0,False,False
+Sardines,534.0,624.0,2.0,False,False
+Mango,270.0,396.0,29.0,False,False
+Arborio Rice,90.0,423.0,83.0,False,False
+Potato,33.6,66.0,56.0,False,False
+Corn Oil,50.0,87.5,61.0,False,False
+Butter Biscuit,228.0,594.0,100.0,False,False
+Peas,297.0,309.0,53.0,False,False
+Cream,230.0,430.0,96.0,False,False
+Spinach,98.4,280.8,4.0,False,False
+Sardines,264.0,552.0,11.0,False,False
+White Sugar,94.0,220.0,20.0,False,False
+Bread Flour,31.5,129.0,73.0,False,False
+Cucumber,153.0,243.0,38.0,False,False
+Swiss Cheese,232.0,368.0,52.0,False,False
+Peanut Oil,256.0,308.0,26.0,False,False
+Blueberries,660.0,1620.0,61.0,False,False
+Chocolate Biscuit,375.0,460.0,38.0,False,False
+Cheese,477.0,495.0,95.0,False,False
+Palm Oil,77.4,221.4,96.0,False,False
+Eggplant,222.0,294.0,12.0,False,False
+Garlic,189.0,812.0,77.0,False,False
+Jasmine Rice,432.25,798.0,49.0,False,False
+Rice Flour,104.0,210.0,88.0,False,False
+Zucchini,107.5,320.0,65.0,False,False
+Multigrain Bread,179.2,252.8,56.0,False,False
+Ricotta Cheese,396.0,444.0,49.0,False,False
+Bread Flour,126.0,153.0,69.0,False,False
+Cottage Cheese,185.0,190.0,99.0,False,False
+Whipped Cream,116.0,276.0,96.0,False,False
+Almond Flour,123.5,190.0,21.0,False,False
+Lemon,157.5,392.5,2.0,False,False
+Tilapia,665.0,1176.0,38.0,False,False
+Lettuce,116.0,118.0,80.0,False,False
+Peanut Oil,228.0,440.0,32.0,False,False
+Sardines,198.0,750.0,56.0,False,False
+Arabica Coffee,1240.0,1360.0,11.0,False,False
+Coconut,445.0,905.0,16.0,False,False
+Cod,184.0,880.0,5.0,False,False
+Banana,5512.08,11319.45,16.0,False,False
+Black Rice,524.6,976.0,94.0,False,False
+Pomegranate,360.0,372.0,50.0,False,False
+Pineapple,245.0,486.5,42.0,False,False
+Peach,188.0,480.0,27.0,False,False
+Arborio Rice,427.5,499.5,19.0,False,False
+Plum,77.0,157.85,25.0,False,False
+Sushi Rice,81.7,141.9,23.0,False,False
+Arabica Coffee,1554.0,1932.0,54.0,False,False
+Pear,274.5,315.0,92.0,False,False
+Sourdough Bread,136.0,480.0,23.0,False,False
+Pear,130.5,513.0,31.0,False,False
+Heavy Cream,58.8,466.2,45.0,False,False
+White Rice,36.0,136.8,69.0,False,False
+Cauliflower,128.0,230.4,45.0,False,False
+Canola Oil,209.3,342.7,45.0,False,False
+Avocado Oil,990.0,1380.0,89.0,False,False
+Bread Flour,51.0,118.5,25.0,False,False
+Gouda Cheese,700.0,1148.0,13.0,False,False
+Black Rice,474.0,1056.0,21.0,False,False
+Greek Yogurt,186.0,480.0,11.0,False,False
+Tuna,450.0,2178.0,16.0,False,False
+Buttermilk,117.5,307.5,36.0,False,False
+Orange,45.0,309.0,12.0,False,False
+Pomegranate,114.0,402.0,53.0,False,False
+Tuna,1044.0,2772.0,17.0,False,False
+Sour Cream,44.0,60.0,4.0,False,False
+Rice Flour,198.0,302.0,2.0,False,False
+Long Grain Rice,39.0,67.5,88.0,False,False
+Bell Pepper,315.0,562.5,80.0,False,False
+Bell Pepper,225.0,621.0,73.0,False,False
+Pineapple,192.5,315.0,19.0,False,False
+Cod,248.0,400.0,10.0,False,False
+Green Tea,504.0,712.0,99.0,False,False
+Sardines,438.0,732.0,47.0,False,False
+Sourdough Bread,48.0,440.0,86.0,False,False
+Short Grain Rice,159.0,321.0,3.0,False,False
+Powdered Sugar,170.0,262.5,1.0,False,False
+Swiss Cheese,648.0,882.9,62.0,False,False
+Tuna,1656.0,3078.0,57.0,False,False
+Cucumber,55.8,185.4,29.0,False,False
+Eggplant,93.0,120.0,9.0,False,False
+Garlic,532.0,672.0,82.0,False,False
+Vegetable Oil,114.0,160.0,21.0,False,False
+Whipped Cream,368.0,740.0,90.0,False,False
+Cheddar Cheese,792.0,1665.0,5.0,False,False
+Coconut,495.0,630.0,50.0,False,False
+Egg (Turkey),110.0,267.5,67.0,False,False
+Herbal Tea,1488.0,3999.0,74.0,False,False
+Sesame Oil,175.5,539.5,32.0,False,False
+Black Rice,209.1,676.5,34.0,False,False
+Orange,123.0,135.0,92.0,False,False
+Black Tea,280.0,705.0,46.0,False,False
+Asparagus,110.0,145.0,60.0,False,False
+Palm Oil,72.0,176.4,10.0,False,False
+Swiss Cheese,400.0,984.0,1.0,False,False
+Mango,427.2,724.8,11.0,False,False
+Egg (Turkey),190.0,380.0,27.0,False,False
+Whole Wheat Flour,184.25,242.0,6.0,False,False
+Robusta Coffee,620.0,1590.0,97.0,False,False
+Watermelon,225.0,429.0,42.0,False,False
+Green Coffee,937.5,1350.0,12.0,False,False
+Cream,72.5,137.5,85.0,False,False
+Oatmeal Biscuit,170.0,280.0,85.0,False,False
+Green Tea,120.0,800.0,40.0,False,False
+Anchovies,880.0,1690.0,86.0,False,False
+Cheddar Cheese,360.0,720.0,48.0,False,False
+Avocado Oil,100.0,330.0,52.0,False,False
+Arabica Coffee,441.0,693.0,38.0,False,False
+Trout,900.0,2088.0,42.0,False,False
+Cod,448.0,1088.0,5.0,False,False
+Rye Bread,207.0,480.0,50.0,False,False
+Basmati Rice,252.0,598.5,69.0,False,False
+White Sugar,48.0,52.0,20.0,False,False
+Sourdough Bread,135.0,229.5,83.0,False,False
+White Tea,900.0,2325.0,68.0,False,False
+White Bread,232.5,437.5,51.0,False,False
+Mozzarella Cheese,672.0,791.0,84.0,False,False
+Peanut Oil,240.0,500.0,15.0,False,False
+Gouda Cheese,679.0,770.0,40.0,False,False
+Chocolate Biscuit,55.0,555.0,24.0,False,False
+Pomegranate,84.0,90.0,15.0,False,False
+Sunflower Oil,220.0,262.5,28.0,False,False
+Jasmine Rice,114.0,142.5,4.0,False,False
+Haddock,837.0,1422.0,87.0,False,False
+Black Rice,408.0,990.0,31.0,False,False
+Rye Bread,78.4,302.4,1.0,False,False
+Lime,42.0,106.0,54.0,False,False
+Pomegranate,552.0,888.0,22.0,False,False
+Robusta Coffee,680.0,1100.0,6.0,False,False
+Multigrain Bread,161.0,322.0,59.0,False,False
+Cucumber,82.25,196.0,19.0,False,False
+Olive Oil,312.0,642.0,46.0,False,False
+Mushrooms,306.0,876.0,21.0,False,False
+Egg (Goose),35.0,220.0,63.0,False,False
+Greek Yogurt,3172.54,3735.41,37.0,False,False
+Peach,160.0,188.0,20.0,False,False
+White Tea,1275.0,3595.5,31.0,False,False
+Sushi Rice,327.25,484.5,19.0,False,False
+Strawberries,182.9,224.2,54.0,False,False
+Mushrooms,227.5,422.5,6.0,False,False
+Broccoli,124.0,332.0,77.0,False,False
+White Bread,140.0,300.0,73.0,False,False
+Greek Yogurt,270.0,432.0,83.0,False,False
+Canola Oil,181.7,333.5,13.0,False,False
+Lime,58.0,240.0,53.0,False,False
+Canola Oil,105.8,317.4,25.0,False,False
+Blueberries,420.0,950.0,53.0,False,False
+Mozzarella Cheese,115.2,208.8,28.0,False,False
+Tuna,1602.0,2340.0,96.0,False,False
+White Tea,500.0,1575.0,6.0,False,False
+Black Coffee,555.0,1695.0,66.0,False,False
+Bread Flour,145.5,247.5,16.0,False,False
+Feta Cheese,686.0,735.0,29.0,False,False
+Kiwi,222.0,522.0,62.0,False,False
+Digestive Biscuit,388.0,772.0,42.0,False,False
+Arabica Coffee,1940.0,3920.0,98.0,False,False
+Lemon,225.0,365.0,13.0,False,False
+Arabica Coffee,920.0,2700.0,65.0,False,False
+Broccoli,160.0,552.0,12.0,False,False
+Kale,308.0,420.0,43.0,False,False
+Bread Flour,93.0,127.5,80.0,False,False
+Herbal Tea,1770.0,1800.0,82.0,False,False
+Blueberries,230.0,770.0,15.0,False,False
+Digestive Biscuit,156.0,384.0,12.0,False,False
+Gouda Cheese,476.0,693.0,20.0,False,False
+Almond Flour,712.5,1425.0,77.0,False,False
+Chocolate Biscuit,480.0,720.0,68.0,False,False
+Haddock,153.0,990.0,63.0,False,False
+Egg (Duck),23.0,48.0,78.0,False,False
+Peach,60.0,144.0,67.0,False,False
+Mackerel,532.5,577.5,68.0,False,False
+Egg (Goose),242.5,280.0,58.0,False,False
+Zucchini,72.5,287.5,69.0,False,False
+Bell Pepper,211.6,289.8,55.0,False,False
+Cheese,722.0,1662.5,49.0,False,False
+Zucchini,147.5,207.5,87.0,False,False
+Orange,285.2,511.5,1.0,False,False
+Kiwi,168.0,300.0,30.0,False,False
+Coconut,95.0,220.0,37.0,False,False
+Butter,255.0,318.0,89.0,False,False
+Bread Flour,85.5,147.0,94.0,False,False
+Broccoli,380.0,492.0,46.0,False,False
+Sushi Rice,378.0,724.5,69.0,False,False
+Rice Flour,62.0,200.0,23.0,False,False
+Pear,184.5,522.0,62.0,False,False
+Feta Cheese,679.0,1267.0,28.0,False,False
+Milk,43.0,76.0,75.0,False,False
+Palm Oil,133.2,253.8,34.0,False,False
+Bread Flour,105.0,243.0,58.0,False,False
+Cheese,634.8,929.2,56.0,False,False
+Carrot,100.5,175.5,82.0,False,False
+Short Grain Rice,54.0,60.0,78.0,False,False
+Arabica Coffee,462.0,987.0,62.0,False,False
+Grapes,484.0,709.5,99.0,False,False
+Tilapia,546.0,567.0,100.0,False,False
+Olive Oil,498.0,690.0,7.0,False,False
+Robusta Coffee,441.0,619.5,51.0,False,False
+Peas,147.0,171.0,21.0,False,False
+Brown Rice,42.5,145.0,29.0,False,False
+Buttermilk,124.8,254.4,55.0,False,False
+Mushrooms,474.0,708.0,20.0,False,False
+Palm Oil,63.0,214.2,14.0,False,False
+Cucumber,136.8,163.8,91.0,False,False
+Swiss Cheese,744.0,1152.0,85.0,False,False
+Halibut,800.0,2360.0,65.0,False,False
+Trout,218.5,414.0,74.0,False,False
+Vegetable Oil,140.0,182.0,15.0,False,False
+Digestive Biscuit,360.0,560.0,14.0,False,False
+Digestive Biscuit,308.0,568.0,75.0,False,False
+Apricot,190.0,545.0,62.0,False,False
+Tilapia,651.0,812.0,83.0,False,False
+Evaporated Milk,46.0,200.0,26.0,False,False
+Green Tea,387.6,851.2,26.0,False,False
+Heavy Cream,228.0,516.0,4.0,False,False
+Papaya,265.5,715.5,69.0,False,False
+Blueberries,890.0,1110.0,42.0,False,False
+Blueberries,530.0,780.0,51.0,False,False
+Plum,42.9,284.7,5.0,False,False
+Yogurt,103.25,213.5,82.0,False,False
+Onion,68.0,198.0,23.0,False,False
+Tuna,450.0,936.0,36.0,False,False
+Anchovies,810.0,1010.0,77.0,False,False
+Apple,283.5,441.0,23.0,False,False
+Watermelon,213.0,324.0,25.0,False,False
+Cauliflower,130.0,222.5,44.0,False,False
+Greek Yogurt,78.0,348.0,81.0,False,False
+Haddock,756.0,1242.0,38.0,False,False
+Blueberries,280.0,720.0,12.0,False,False
+Strawberries,564.0,1098.0,84.0,False,False
+Kiwi,282.0,600.0,20.0,False,False
+Coconut Sugar,100.0,205.0,26.0,False,False
+Tomato,210.0,355.0,64.0,False,False
+Cheese,900.0,1287.0,52.0,False,False
+Milk,74.0,100.0,11.0,False,False
+Green Coffee,324.0,1440.0,83.0,False,False
+Eggplant,273.0,555.0,93.0,False,False
+Grapes,451.0,918.5,18.0,False,False
+Bread Flour,126.0,255.0,95.0,False,False
+Halibut,360.0,880.0,95.0,False,False
+Sourdough Bread,54.0,333.0,92.0,False,False
+Black Rice,552.5,1040.0,70.0,False,False
+Butter Biscuit,198.0,600.0,7.0,False,False
+Tilapia,413.0,483.0,50.0,False,False
+Grapes,121.0,599.5,26.0,False,False
+Gouda Cheese,469.0,1155.0,36.0,False,False
+Cheese,702.0,981.0,41.0,False,False
+Lemon,176.4,372.4,9.0,False,False
+Heavy Cream,252.0,340.0,90.0,False,False
+White Bread,75.0,160.0,88.0,False,False
+Arabica Coffee,720.0,1980.0,35.0,False,False
+Grapes,484.0,990.0,37.0,False,False
+Banana,5112.9,10010.52,5.0,False,False
+Broccoli,120.0,424.0,3.0,False,False
+Green Beans,62.0,72.0,46.0,False,False
+Cod,128.0,488.0,62.0,False,False
+White Sugar,28.0,214.0,30.0,False,False
+Tomato,110.0,147.5,51.0,False,False
+Long Grain Rice,103.5,190.5,22.0,False,False
+Long Grain Rice,106.5,180.0,43.0,False,False
+Carrot,147.2,227.2,41.0,False,False
+Peanut Oil,196.0,412.0,96.0,False,False
+Pomegranate,312.0,534.0,81.0,False,False
+Egg (Turkey),140.0,212.5,100.0,False,False
+Strawberries,97.6,561.2,27.0,False,False
+Zucchini,130.0,347.5,100.0,False,False
+Trout,1046.5,1966.5,85.0,False,False
+Mango,272.6,404.2,63.0,False,False
+Halibut,940.0,2340.0,44.0,False,False
+Rye Bread,150.0,339.0,100.0,False,False
+Sour Cream,172.0,228.0,65.0,False,False
+Cheddar Cheese,605.2,792.1,46.0,False,False
+Egg (Turkey),47.5,255.0,28.0,False,False
+Swiss Cheese,560.0,1136.0,20.0,False,False
+Eggplant,291.0,507.0,59.0,False,False
+Sunflower Oil,217.5,265.0,3.0,False,False
+White Tea,1450.0,3100.0,78.0,False,False
+Coconut,80.0,140.0,29.0,False,False
+Pineapple,227.5,238.0,13.0,False,False
+Basmati Rice,67.5,247.5,74.0,False,False
+Bell Pepper,337.5,459.0,68.0,False,False
+Vanilla Biscuit,440.0,566.5,75.0,False,False
+Orange,239.4,302.1,82.0,False,False
+Eggplant,51.0,150.0,17.0,False,False
+Evaporated Milk,121.6,294.5,42.0,False,False
+Whipped Cream,304.0,644.0,68.0,False,False
+Sesame Oil,500.5,1033.5,46.0,False,False
+Cream,45.0,237.5,4.0,False,False
+Coconut Sugar,255.0,635.0,13.0,False,False
+Asparagus,340.0,705.0,95.0,False,False
+Wild Rice,460.0,1100.0,29.0,False,False
+Long Grain Rice,147.0,286.5,53.0,False,False
+Onion,100.0,248.0,57.0,False,False
+Salmon,1320.0,1950.0,59.0,False,False
+Potato,31.2,114.0,79.0,False,False
+Green Coffee,516.0,1272.0,65.0,False,False
+Powdered Sugar,115.0,190.0,24.0,False,False
+Cauliflower,46.55,193.55,48.0,False,False
+Kale,244.0,620.0,2.0,False,False
+Garlic,301.0,511.0,26.0,False,False
+Green Tea,680.0,858.5,37.0,False,False
+Green Tea,272.0,1064.0,47.0,False,False
+Green Tea,704.0,1408.0,28.0,False,False
+Cottage Cheese,445.0,825.0,81.0,False,False
+Wild Rice,260.0,730.0,59.0,False,False
+Pear,117.0,279.0,14.0,False,False
+Peach,148.0,244.0,32.0,False,False
+Yogurt,133.0,204.75,48.0,False,False
+Feta Cheese,560.0,1120.0,53.0,False,False
+Sweet Potato,200.0,264.0,91.0,False,False
+Butter,65.1,272.8,69.0,False,False
+Coconut Oil,165.0,560.0,25.0,False,False
+Apple,150.5,497.0,77.0,False,False
+Mushrooms,210.8,700.6,36.0,False,False
+Mackerel,615.0,1320.0,14.0,False,False
+Whole Wheat Bread,59.5,70.0,26.0,False,False
+Sushi Rice,171.0,427.5,60.0,False,False
+Cod,520.0,936.0,94.0,False,False
+Papaya,202.5,229.5,16.0,False,False
+Egg (Goose),87.5,257.5,91.0,False,False
+Bread Flour,144.0,219.0,89.0,False,False
+Coconut,280.0,345.0,53.0,False,False
+Ricotta Cheese,294.0,402.0,11.0,False,False
+Raw Sugar,150.0,283.5,38.0,False,False
+Haddock,270.0,1161.0,3.0,False,False
+Papaya,90.0,144.0,50.0,False,False
+Sesame Oil,552.5,656.5,24.0,False,False
+Green Beans,180.6,262.5,85.0,False,False
+Sourdough Bread,260.0,456.0,9.0,False,False
+Cottage Cheese,335.0,795.0,98.0,False,False
+Ricotta Cheese,528.0,1002.0,39.0,False,False
+Robusta Coffee,140.0,920.0,24.0,False,False
+Tilapia,569.5,1011.7,85.0,False,False
+Feta Cheese,518.0,553.0,42.0,False,False
+Cheddar Cheese,189.0,837.0,51.0,False,False
+Butter Biscuit,132.0,696.0,71.0,False,False
+Ricotta Cheese,546.0,1140.0,5.0,False,False
+Multigrain Bread,297.5,385.0,42.0,False,False
+Peas,36.0,69.0,88.0,False,False
+Pomegranate,258.0,654.0,73.0,False,False
+Yogurt,161.0,210.0,67.0,False,False
+Watermelon,69.0,351.0,72.0,False,False
+Egg (Duck),77.0,118.0,55.0,False,False
+Sweet Potato,130.0,292.0,61.0,False,False
+Banana,1255.42,2204.64,27.0,False,False
+Swiss Cheese,160.0,728.0,65.0,False,False
+Cheddar Cheese,279.0,1125.0,7.0,False,False
+Butter,104.4,205.9,41.0,False,False
+Black Tea,295.0,380.0,15.0,False,False
+Long Grain Rice,16.5,136.5,65.0,False,False
+Black Coffee,372.0,868.0,42.0,False,False
+Haddock,675.0,1458.0,40.0,False,False
+Black Coffee,165.0,240.0,4.0,False,False
+Anchovies,600.0,960.0,48.0,False,False
+Lemon,218.4,307.2,70.0,False,False
+Egg (Goose),107.5,320.0,98.0,False,False
+Bread Flour,37.5,91.5,41.0,False,False
+Parmesan Cheese,1132.8,1805.4,67.0,False,False
+Mackerel,225.0,750.0,43.0,False,False
+Arborio Rice,252.0,585.0,73.0,False,False
+Whole Wheat Bread,318.5,378.0,57.0,False,False
+White Sugar,54.0,210.0,4.0,False,False
+Buttermilk,68.6,240.1,78.0,False,False
+Sour Cream,368.0,572.0,78.0,False,False
+Tuna,666.0,2106.0,73.0,False,False
+Powdered Sugar,70.0,312.5,5.0,False,False
+Tilapia,210.0,266.0,23.0,False,False
+Arabica Coffee,1960.0,2060.0,79.0,False,False
+Lemon,162.5,212.5,37.0,False,False
+Rice Flour,84.0,126.0,22.0,False,False
+Lemon,157.5,292.5,31.0,False,False
+Broccoli,340.0,412.0,44.0,False,False
+Egg (Duck),44.0,116.0,38.0,False,False
+Plum,104.0,464.0,35.0,False,False
+Coconut Sugar,245.0,610.0,45.0,False,False
+Pomegranate,354.0,876.0,18.0,False,False
+Raw Sugar,28.5,78.0,85.0,False,False
+Eggplant,141.0,330.0,54.0,False,False
+Grapes,539.0,1072.5,19.0,False,False
+Watermelon,153.0,408.0,17.0,False,False
+Anchovies,1000.0,1080.0,92.0,False,False
+Yogurt,93.5,188.7,26.0,False,False
+Whipped Cream,56.0,88.0,14.0,False,False
+Egg (Quail),23.2,93.6,35.0,False,False
+Chocolate Biscuit,500.0,630.0,79.0,False,False
+Ricotta Cheese,294.0,738.0,38.0,False,False
+Vegetable Oil,150.0,188.0,69.0,False,False
+Heavy Cream,336.2,721.6,93.0,False,False
+Cottage Cheese,326.4,604.8,2.0,False,False
+Corn Oil,175.0,387.5,3.0,False,False
+Salmon,735.0,1665.0,37.0,False,False
+Mackerel,667.5,937.5,94.0,False,False
+Cheese,792.0,1188.0,14.0,False,False
+Green Tea,312.0,1112.0,18.0,False,False
+Cauliflower,217.5,452.5,4.0,False,False
+Oatmeal Biscuit,465.0,680.0,35.0,False,False
+Egg (Turkey),55.2,196.8,8.0,False,False
+Vanilla Biscuit,517.0,632.5,70.0,False,False
+Digestive Biscuit,152.0,516.0,64.0,False,False
+Evaporated Milk,22.0,152.0,96.0,False,False
+White Tea,1518.0,2985.4,91.0,False,False
+Avocado Oil,500.0,1310.0,6.0,False,False
+Egg (Goose),225.0,347.5,87.0,False,False
+Arborio Rice,387.0,747.0,67.0,False,False
+Cauliflower,215.0,275.0,6.0,False,False
+Almond Flour,513.0,1368.0,20.0,False,False
+Watermelon,81.0,210.0,58.0,False,False
+Rye Bread,150.0,384.0,49.0,False,False
+Onion,136.0,194.0,11.0,False,False
+Sourdough Bread,92.4,399.0,3.0,False,False
+Cheese,460.0,515.2,72.0,False,False
+Bell Pepper,114.4,303.6,20.0,False,False
+White Tea,1550.0,2150.0,100.0,False,False
+Broccoli,316.0,340.0,63.0,False,False
+Peach,292.0,600.0,19.0,False,False
+Carrot,26.1,137.75,19.0,False,False
+Kale,316.0,664.0,26.0,False,False
+Arabica Coffee,460.0,760.0,28.0,False,False
+Milk,18.0,104.0,38.0,False,False
+Sunflower Oil,60.0,95.0,71.0,False,False
+Watermelon,159.0,249.0,77.0,False,False
+Yogurt,148.75,171.5,75.0,False,False
+Sesame Oil,97.5,468.0,96.0,False,False
+Anchovies,660.0,1070.0,37.0,False,False
+Corn Oil,42.5,207.5,46.0,False,False
+Grapes,71.5,495.0,18.0,False,False
+Digestive Biscuit,136.0,244.0,20.0,False,False
+Swiss Cheese,680.0,1008.0,93.0,False,False
+Cabbage,12.0,61.0,23.0,False,False
+Oatmeal Biscuit,410.0,675.0,58.0,False,False
+Sourdough Bread,284.0,460.0,14.0,False,False
+Mozzarella Cheese,406.0,588.0,89.0,False,False
+Rice Flour,30.0,192.0,26.0,False,False
+Pineapple,238.0,294.0,83.0,False,False
+White Sugar,26.0,184.0,61.0,False,False
+Sesame Oil,292.5,669.5,77.0,False,False
+Egg (Goose),98.0,279.3,70.0,False,False
+Black Coffee,961.0,1348.5,68.0,False,False
+Peanut Oil,316.0,460.0,29.0,False,False
+Peas,225.0,429.0,73.0,False,False
+Almond Flour,722.0,741.0,53.0,False,False
+Canola Oil,220.8,312.8,4.0,False,False
+Canola Oil,158.7,220.8,75.0,False,False
+Butter,144.0,402.0,3.0,False,False
+Cream,196.8,393.6,31.0,False,False
+Zucchini,107.5,185.0,25.0,False,False
+Green Coffee,1080.0,1968.0,26.0,False,False
+Milk,11.7,99.9,46.0,False,False
+Cabbage,62.0,157.0,12.0,False,False
+Coconut Sugar,85.0,455.0,89.0,False,False
+Sesame Oil,650.0,1261.0,57.0,False,False
+All-Purpose Flour,94.5,213.5,56.0,False,False
+Whipped Cream,401.8,418.2,80.0,False,False
+Herbal Tea,610.0,976.0,32.0,False,False
+Haddock,387.0,954.0,71.0,False,False
+Green Coffee,348.0,924.0,40.0,False,False
+Grapes,203.5,544.5,23.0,False,False
+Cheddar Cheese,756.5,1041.3,41.0,False,False
+Basmati Rice,114.4,316.8,46.0,False,False
+White Tea,2275.0,3800.0,15.0,False,False
+Ricotta Cheese,310.0,545.6,70.0,False,False
+Trout,1176.0,2088.0,47.0,False,False
+Egg (Duck),37.0,98.0,89.0,False,False
+White Bread,195.0,365.0,24.0,False,False
+Cauliflower,122.4,308.55,97.0,False,False
+Arabica Coffee,1480.0,2960.0,66.0,False,False
+Pineapple,63.0,266.0,96.0,False,False
+Cauliflower,235.6,406.72,72.0,False,False
+Egg (Turkey),97.5,240.0,44.0,False,False
+Peas,144.0,309.0,41.0,False,False
+Strawberries,342.2,855.5,81.0,False,False
+Greek Yogurt,117.0,234.0,59.0,False,False
+Papaya,369.6,497.2,32.0,False,False
+Sardines,180.0,204.0,31.0,False,False
+Sesame Oil,91.0,188.5,73.0,False,False
+Powdered Sugar,52.5,120.0,41.0,False,False
+Jasmine Rice,80.75,432.25,27.0,False,False
+Cauliflower,85.0,150.0,71.0,False,False
+Jasmine Rice,266.0,655.5,65.0,False,False
+Plum,249.6,518.7,67.0,False,False
+Grapes,478.5,489.5,38.0,False,False
+Papaya,108.0,342.0,77.0,False,False
+Sushi Rice,197.4,449.4,87.0,False,False
+Digestive Biscuit,244.0,424.0,64.0,False,False
+Rye Bread,134.4,179.2,1.0,False,False
+Chocolate Biscuit,185.0,595.0,23.0,False,False
+Arabica Coffee,900.0,2840.0,6.0,False,False
+Bread Flour,130.5,172.5,21.0,False,False
+Almond Flour,351.5,674.5,89.0,False,False
+Robusta Coffee,607.7,1194.8,94.0,False,False
+Pomegranate,372.0,888.0,86.0,False,False
+Yogurt,107.1,246.5,31.0,False,False
+Grapes,209.0,423.5,8.0,False,False
+Mackerel,570.0,592.5,47.0,False,False
+Egg (Quail),27.2,82.4,30.0,False,False
+Eggplant,75.0,108.0,98.0,False,False
+Egg (Turkey),215.0,307.5,66.0,False,False
+Oatmeal Biscuit,205.0,440.0,99.0,False,False
+Cauliflower,192.5,217.5,73.0,False,False
+Egg (Duck),41.0,110.0,100.0,False,False
+Orange,129.8,283.2,66.0,False,False
+Avocado Oil,530.0,1530.0,83.0,False,False
+Chocolate Biscuit,340.0,840.0,26.0,False,False
+Swiss Cheese,768.0,1224.0,17.0,False,False
+Garlic,231.0,448.0,92.0,False,False
+Cauliflower,82.5,120.0,52.0,False,False
+Watermelon,270.0,321.0,84.0,False,False
+Brown Rice,77.5,220.0,22.0,False,False
+Asparagus,460.0,865.0,20.0,False,False
+Cauliflower,165.0,210.0,39.0,False,False
+Anchovies,830.0,1220.0,20.0,False,False
+Mango,420.0,650.0,68.0,False,False
+Haddock,684.0,1386.0,86.0,False,False
+Pomegranate,156.0,210.0,8.0,False,False
+Green Coffee,762.5,2012.5,61.0,False,False
+Evaporated Milk,28.5,176.7,21.0,False,False
+Apricot,365.0,735.0,10.0,False,False
+Whole Wheat Flour,108.65,233.2,50.0,False,False
+Avocado Oil,140.0,240.0,62.0,False,False
+Mango,495.0,555.0,57.0,False,False
+Asparagus,400.0,860.0,71.0,False,False
+Eggplant,147.0,342.0,48.0,False,False
+Grapes,137.5,687.5,59.0,False,False
+Sesame Oil,253.5,884.0,89.0,False,False
+Orange,272.6,321.9,74.0,False,False
+Sardines,66.0,420.0,100.0,False,False
+Peanut Oil,84.0,404.0,37.0,False,False
+Kiwi,216.6,752.4,87.0,False,False
+Palm Oil,104.4,223.2,61.0,False,False
+Plum,327.25,612.15,36.0,False,False
+Cauliflower,157.5,402.5,45.0,False,False
+Coconut Oil,270.0,615.0,8.0,False,False
+Cherry,240.0,328.0,76.0,False,False
+Cauliflower,142.5,387.5,37.0,False,False
+Vegetable Oil,36.0,178.0,81.0,False,False
+Tuna,288.0,1890.0,52.0,False,False
+Buttermilk,97.5,267.5,54.0,False,False
+Lemon,144.55,313.6,34.0,False,False
+Salmon,1185.0,1245.0,46.0,False,False
+Egg (Quail),62.4,67.2,60.0,False,False
+Sushi Rice,93.5,318.75,7.0,False,False
+Egg (Chicken),2.0,16.0,63.0,False,False
+Arborio Rice,153.0,252.0,27.0,False,False
+Heavy Cream,296.0,320.0,96.0,False,False
+Sushi Rice,43.0,167.7,72.0,False,False
+Basmati Rice,49.5,337.5,6.0,False,False
+Grapes,544.5,550.0,16.0,False,False
+Swiss Cheese,512.0,864.0,33.0,False,False
+Pear,258.1,280.35,89.0,False,False
+Corn Oil,65.0,97.5,45.0,False,False
+Raw Sugar,108.0,210.0,78.0,False,False
+Mozzarella Cheese,255.6,859.1,67.0,False,False
+Mushrooms,144.0,168.0,17.0,False,False
+Onion,32.0,116.0,46.0,False,False
+Banana,545.61,797.43,90.0,False,False
+Zucchini,222.5,407.5,51.0,False,False
+Cherry,456.0,928.0,57.0,False,False
+Herbal Tea,1830.0,4770.0,11.0,False,False
+Short Grain Rice,168.0,396.0,69.0,False,False
+Cream,49.35,54.05,36.0,False,False
+Grapes,324.5,874.5,16.0,False,False
+Green Coffee,240.0,480.0,51.0,False,False
+Rye Bread,297.0,561.0,9.0,False,False
+Green Tea,192.0,472.0,58.0,False,False
+Sushi Rice,339.3,369.75,40.0,False,False
+Egg (Duck),52.0,70.0,16.0,False,False
+Spinach,110.25,350.35,39.0,False,False
+Apricot,445.0,540.0,55.0,False,False
+Kiwi,365.4,429.2,100.0,False,False
+Black Rice,306.25,350.0,46.0,False,False
+Green Tea,208.0,640.0,49.0,False,False
+Egg (Quail),74.4,131.2,37.0,False,False
+Papaya,348.3,645.0,96.0,False,False
+Heavy Cream,296.0,404.0,68.0,False,False
+Black Tea,95.0,545.0,84.0,False,False
+Short Grain Rice,192.0,465.0,100.0,False,False
+Bell Pepper,220.5,288.0,31.0,False,False
+Parmesan Cheese,1188.0,2244.0,98.0,False,False
+Buttermilk,147.0,249.9,91.0,False,False
+Cabbage,81.0,117.0,19.0,False,False
+Haddock,711.0,819.0,95.0,False,False
+Egg (Chicken),4.4,4.8,68.0,False,False
+Brown Rice,127.5,142.5,4.0,False,False
+Arabica Coffee,1300.0,2120.0,26.0,False,False
+Whipped Cream,220.0,568.0,48.0,False,False
+White Rice,32.4,68.4,34.0,False,False
+Parmesan Cheese,444.0,984.0,28.0,False,False
+Salmon,1320.0,1755.0,87.0,False,False
+Pineapple,70.0,185.5,41.0,False,False
+Bread Flour,148.5,255.0,10.0,False,False
+Asparagus,220.8,316.8,79.0,False,False
+Wild Rice,190.0,850.0,100.0,False,False
+Yogurt,21.0,183.75,9.0,False,False
+Buttermilk,175.95,402.9,34.0,False,False
+Egg (Duck),63.0,140.0,18.0,False,False
+Asparagus,366.6,540.5,96.0,False,False
+White Bread,180.0,357.5,68.0,False,False
+Wild Rice,580.0,830.0,26.0,False,False
+Egg (Goose),220.0,372.5,100.0,False,False
+White Rice,97.2,156.6,82.0,False,False
+Powdered Sugar,160.0,410.0,52.0,False,False
+Milk,12.0,60.0,88.0,False,False
+Mango,317.2,572.0,35.0,False,False
+Oatmeal Biscuit,140.0,545.0,30.0,False,False
+Spinach,57.5,157.5,24.0,False,False
+Blueberries,870.0,1540.0,100.0,False,False
+Robusta Coffee,590.0,620.0,51.0,False,False
+Watermelon,39.0,72.0,52.0,False,False
+Pomegranate,486.0,576.0,10.0,False,False
+White Bread,152.5,265.0,48.0,False,False
+Carrot,120.0,174.0,74.0,False,False
+Brown Rice,97.5,232.5,32.0,False,False
+Cabbage,4591.95,9117.35,35.0,False,False
+Egg (Goose),150.0,230.0,60.0,False,False
+Sour Cream,90.2,102.5,87.0,False,False
+Almond Flour,750.5,1235.0,69.0,False,False
+Broccoli,188.0,532.0,29.0,False,False
+Jasmine Rice,95.0,441.75,1.0,False,False
+Gouda Cheese,287.0,364.0,30.0,False,False
+Tilapia,322.0,938.0,22.0,False,False
+Palm Oil,120.6,185.4,60.0,False,False
+Arborio Rice,229.5,661.5,42.0,False,False
+White Sugar,84.0,140.0,8.0,False,False
+Sesame Oil,552.5,689.0,53.0,False,False
+Sunflower Oil,57.5,245.0,86.0,False,False
+Bell Pepper,378.0,544.5,67.0,False,False
+Greek Yogurt,1192.24,2171.58,56.0,False,False
+White Bread,155.0,250.0,44.0,False,False
+Egg (Goose),162.5,172.5,36.0,False,False
+Lime,36.0,172.0,45.0,False,False
+Egg (Chicken),14.0,18.8,55.0,False,False
+Vegetable Oil,46.0,110.0,23.0,False,False
+Jasmine Rice,123.5,237.5,12.0,False,False
+Robusta Coffee,200.0,650.0,28.0,False,False
+Mozzarella Cheese,396.0,439.2,17.0,False,False
+Whole Wheat Flour,225.5,409.75,1.0,False,False
+Salmon,1095.0,1515.0,92.0,False,False
+White Tea,2025.0,2925.0,86.0,False,False
+Onion,40.0,162.0,78.0,False,False
+Black Coffee,1170.0,1575.0,42.0,False,False
+Butter Biscuit,504.0,672.0,12.0,False,False
+Corn Oil,80.0,137.5,11.0,False,False
+Coconut Oil,450.0,480.0,64.0,False,False
+Evaporated Milk,140.0,290.0,54.0,False,False
+Bell Pepper,405.0,495.0,88.0,False,False
+Lettuce,200.0,228.0,33.0,False,False
+Brown Rice,222.5,260.0,63.0,False,False
+Whole Wheat Flour,102.6,178.2,54.0,False,False
+Rye Bread,183.0,270.0,97.0,False,False
+Orange,225.0,300.0,65.0,False,False
+Multigrain Bread,278.4,524.8,44.0,False,False
+Bread Flour,106.5,151.5,57.0,False,False
+Haddock,882.0,1188.0,20.0,False,False
+Green Beans,38.0,120.0,79.0,False,False
+Coconut,425.0,505.0,80.0,False,False
+Apple,248.5,406.0,2.0,False,False
+Brown Rice,110.0,302.5,79.0,False,False
+Rice Flour,50.0,192.0,76.0,False,False
+Peanut Oil,96.0,116.0,9.0,False,False
+Anchovies,440.0,1200.0,33.0,False,False
+Powdered Sugar,157.5,272.5,69.0,False,False
+Palm Oil,124.2,176.4,91.0,False,False
+Tuna,1584.0,1746.0,14.0,False,False
+Robusta Coffee,740.0,1190.0,99.0,False,False
+Bell Pepper,441.0,481.5,62.0,False,False
+Egg (Chicken),4.4,5.2,24.0,False,False
+Apricot,275.0,475.0,47.0,False,False
+Ricotta Cheese,585.6,707.6,49.0,False,False
+Feta Cheese,637.0,1085.0,65.0,False,False
+Digestive Biscuit,160.0,256.0,47.0,False,False
+Salmon,780.0,960.0,34.0,False,False
+Lettuce,44.0,174.0,78.0,False,False
+Black Rice,622.3,1244.6,75.0,False,False
+Whole Wheat Flour,162.25,398.75,56.0,False,False
+Chocolate Biscuit,495.0,890.0,16.0,False,False
+Black Tea,95.4,376.3,100.0,False,False
+Watermelon,174.0,471.0,30.0,False,False
+Black Rice,189.0,793.8,13.0,False,False
+Papaya,436.5,756.0,31.0,False,False
+Egg (Goose),122.5,213.15,79.0,False,False
+Cheddar Cheese,630.0,945.0,84.0,False,False
+Blueberries,400.0,870.0,10.0,False,False
+Corn Oil,187.5,272.5,54.0,False,False
+Strawberries,156.0,228.0,58.0,False,False
+Arabica Coffee,260.0,1800.0,68.0,False,False
+Plum,44.0,172.0,94.0,False,False
+Salmon,1470.0,2205.0,61.0,False,False
+Broccoli,140.0,444.0,30.0,False,False
+Mackerel,337.5,817.5,82.0,False,False
+Kale,188.0,464.0,59.0,False,False
+Sesame Oil,578.5,760.5,25.0,False,False
+Black Coffee,495.0,1905.0,56.0,False,False
+Apricot,450.0,660.0,69.0,False,False
+Jasmine Rice,209.0,494.0,59.0,False,False
+Wild Rice,399.75,516.75,88.0,False,False
+Potato,86.4,169.2,23.0,False,False
+Egg (Goose),172.8,297.6,14.0,False,False
+Black Coffee,600.0,1500.0,84.0,False,False
+Whole Wheat Bread,126.0,448.0,43.0,False,False
+Vegetable Oil,102.0,274.0,83.0,False,False
+Black Coffee,1296.3,1639.0,75.0,False,False
+Pear,355.5,796.5,20.0,False,False
+Tilapia,95.2,639.2,17.0,False,False
+Orange,243.0,489.0,71.0,False,False
+Lime,150.0,280.0,92.0,False,False
+Gouda Cheese,336.0,770.0,23.0,False,False
+Onion,100.0,280.0,13.0,False,False
+Haddock,99.0,486.0,91.0,False,False
+Almond Flour,703.0,1567.5,12.0,False,False
+Tomato,27.5,177.5,53.0,False,False
+Heavy Cream,340.0,460.0,63.0,False,False
+Cauliflower,142.5,257.5,88.0,False,False
+Lime,142.5,250.8,64.0,False,False
+Egg (Turkey),148.05,202.1,100.0,False,False
+White Tea,883.75,1944.25,56.0,False,False
+Cabbage,24.0,41.0,72.0,False,False
+Jasmine Rice,251.75,266.0,94.0,False,False
+Butter Biscuit,444.0,690.0,67.0,False,False
+Brown Rice,197.5,365.0,93.0,False,False
+Bread Flour,81.0,202.5,63.0,False,False
+Palm Oil,79.2,219.6,4.0,False,False
+Almond Flour,731.5,1026.0,25.0,False,False
+Apricot,210.0,470.0,99.0,False,False
+Sweet Potato,88.0,178.0,64.0,False,False
+Sour Cream,324.0,364.0,100.0,False,False
+Black Rice,575.0,712.5,61.0,False,False
+Salmon,1170.0,2460.0,95.0,False,False
+Heavy Cream,357.0,714.0,58.0,False,False
+Pomegranate,390.0,414.0,26.0,False,False
+Olive Oil,216.0,540.0,8.0,False,False
+Potato,31.2,136.8,70.0,False,False
+Sunflower Oil,97.5,130.0,93.0,False,False
+White Sugar,78.0,120.0,88.0,False,False
+Cabbage,83.0,87.0,7.0,False,False
+Cucumber,50.4,66.6,9.0,False,False
+Tuna,1530.0,3258.0,34.0,False,False
+Lime,152.0,182.0,70.0,False,False
+Tomato,250.0,405.0,44.0,False,False
+Pomegranate,102.0,366.0,16.0,False,False
+Anchovies,510.0,1460.0,89.0,False,False
+Grapes,297.0,533.5,77.0,False,False
+Sourdough Bread,376.0,696.0,96.0,False,False
+Asparagus,170.0,260.0,26.0,False,False
+Herbal Tea,810.0,900.0,63.0,False,False
+All-Purpose Flour,87.5,122.5,59.0,False,False
+Almond Flour,807.5,1700.5,32.0,False,False
+Rice Flour,48.0,146.0,82.0,False,False
+Halibut,1640.0,3360.0,74.0,False,False
+Apple,59.5,119.0,64.0,False,False
+Canola Oil,57.5,202.4,23.0,False,False
+Tilapia,392.0,1001.0,45.0,False,False
+Evaporated Milk,144.0,164.0,14.0,False,False
+Mushrooms,409.5,800.1,2.0,False,False
+Grapes,165.0,319.0,98.0,False,False
+Onion,78.0,174.0,19.0,False,False
+Pineapple,49.0,276.5,84.0,False,False
+Carrot,111.0,196.5,18.0,False,False
+Parmesan Cheese,749.7,1915.9,7.0,False,False
+Peach,188.0,416.0,48.0,False,False
+Egg (Turkey),105.0,302.5,92.0,False,False
+Tomato,80.0,262.5,36.0,False,False
+Lettuce,176.0,320.0,36.0,False,False
+Yogurt,140.0,264.25,43.0,False,False
+Orange,108.0,378.0,60.0,False,False
+Bread Flour,16.5,27.0,46.0,False,False
+Peach,160.0,360.0,50.0,False,False
+Bread Flour,94.5,106.5,72.0,False,False
+Raw Sugar,135.0,199.5,57.0,False,False
+Multigrain Bread,152.75,282.75,72.0,False,False
+Digestive Biscuit,116.0,452.0,85.0,False,False
+Peach,376.0,648.0,20.0,False,False
+Mango,156.8,607.6,34.0,False,False
+Plum,160.0,180.0,69.0,False,False
+Egg (Goose),125.0,127.5,73.0,False,False
+Cod,576.0,656.0,38.0,False,False
+Pomegranate,132.0,462.0,27.0,False,False
+Chocolate Biscuit,115.0,465.0,38.0,False,False
+Halibut,700.0,2100.0,15.0,False,False
+Cucumber,21.0,71.75,12.0,False,False
+Cheddar Cheese,774.0,783.0,86.0,False,False
+Mackerel,682.5,1357.5,75.0,False,False
+Evaporated Milk,46.0,240.0,76.0,False,False
+Onion,196.0,396.0,9.0,False,False
+Cherry,232.0,400.0,93.0,False,False
+Coconut,160.0,290.0,79.0,False,False
+Pear,378.0,594.0,32.0,False,False
+Yogurt,150.5,267.75,82.0,False,False
+Black Rice,68.2,229.4,34.0,False,False
+Whole Wheat Flour,165.0,341.0,6.0,False,False
+Whole Wheat Bread,203.0,234.5,69.0,False,False
+Ricotta Cheese,384.0,756.0,1.0,False,False
+Canola Oil,43.7,243.8,38.0,False,False
+Cherry,344.0,1144.0,78.0,False,False
+Peanut Oil,152.0,340.0,34.0,False,False
+Buttermilk,175.0,360.0,77.0,False,False
+Asparagus,90.0,285.0,61.0,False,False
+Brown Rice,115.0,232.5,48.0,False,False
+Arabica Coffee,1599.0,2398.5,2.0,False,False
+Canola Oil,121.9,294.4,77.0,False,False
+Haddock,603.0,639.0,34.0,False,False
+Egg (Chicken),7.2,16.0,88.0,False,False
+Whole Wheat Flour,107.25,283.25,8.0,False,False
+Sweet Potato,190.0,216.0,4.0,False,False
+Almond Flour,114.0,988.0,6.0,False,False
+Wild Rice,980.0,1370.0,26.0,False,False
+Jasmine Rice,237.5,707.75,75.0,False,False
+Zucchini,245.0,272.5,38.0,False,False
+Corn Oil,70.0,247.5,49.0,False,False
+Cucumber,120.6,165.6,77.0,False,False
+Onion,40.0,114.0,2.0,False,False
+Trout,777.2,1821.2,77.0,False,False
+Egg (Quail),75.2,137.6,42.0,False,False
+Black Tea,225.0,645.0,67.0,False,False
+Anchovies,860.0,1820.0,53.0,False,False
+Wild Rice,702.0,1209.0,95.0,False,False
+Green Beans,65.1,123.9,70.0,False,False
+Butter Biscuit,72.0,210.0,16.0,False,False
+Gouda Cheese,497.0,1022.0,58.0,False,False
+Anchovies,640.0,1560.0,15.0,False,False
+Coconut Oil,445.0,775.0,31.0,False,False
+Sesame Oil,325.0,949.0,73.0,False,False
+Mango,265.0,380.0,84.0,False,False
+Haddock,171.0,873.0,54.0,False,False
+Broccoli,356.0,612.0,48.0,False,False
+Cod,768.0,832.0,92.0,False,False
+Parmesan Cheese,624.0,1032.0,69.0,False,False
+Sesame Oil,630.5,682.5,51.0,False,False
+Halibut,1760.0,3120.0,29.0,False,False
+Jasmine Rice,156.75,579.5,19.0,False,False
+Jasmine Rice,465.5,850.25,23.0,False,False
+Peach,180.0,560.0,62.0,False,False
+White Rice,144.0,234.0,69.0,False,False
+Halibut,1360.0,3280.0,35.0,False,False
+Apricot,450.0,760.0,72.0,False,False
+Trout,1068.0,2136.0,42.0,False,False
+Cucumber,68.4,225.0,100.0,False,False
+Green Beans,207.9,363.3,46.0,False,False
+Powdered Sugar,158.4,206.4,49.0,False,False
+Pomegranate,396.0,438.0,6.0,False,False
+Bread Flour,96.0,241.5,83.0,False,False
+Black Rice,108.0,366.0,97.0,False,False
+Whole Wheat Flour,236.5,451.0,91.0,False,False
+Black Tea,164.5,573.4,62.0,False,False
+Green Beans,52.0,156.0,10.0,False,False
+Parmesan Cheese,960.0,1536.0,28.0,False,False
+Zucchini,157.5,240.0,16.0,False,False
+Vanilla Biscuit,489.5,616.0,25.0,False,False
+Sweet Potato,160.0,302.0,13.0,False,False
+Vegetable Oil,82.0,182.0,74.0,False,False
+Chocolate Biscuit,265.0,735.0,56.0,False,False
+Haddock,549.0,909.0,76.0,False,False
+Egg (Duck),70.0,144.0,26.0,False,False
+Mango,365.0,370.0,67.0,False,False
+Kale,240.0,596.0,29.0,False,False
+Pomegranate,528.0,792.0,88.0,False,False
+Cauliflower,237.5,385.0,77.0,False,False
+Powdered Sugar,117.5,157.5,81.0,False,False
+Mozzarella Cheese,168.0,623.0,61.0,False,False
+Anchovies,930.0,1630.0,18.0,False,False
+Sunflower Oil,200.0,350.0,38.0,False,False
+Apple,269.5,315.0,28.0,False,False
+Green Beans,84.0,120.0,57.0,False,False
+Egg (Turkey),230.0,287.5,36.0,False,False
+Mushrooms,506.25,612.5,78.0,False,False
+Jasmine Rice,218.5,270.75,54.0,False,False
+Brown Rice,110.0,187.5,72.0,False,False
+Multigrain Bread,133.0,227.5,88.0,False,False
+Evaporated Milk,128.0,198.0,50.0,False,False
+Long Grain Rice,56.55,159.5,70.0,False,False
+White Bread,105.0,342.5,94.0,False,False
+White Sugar,58.0,166.0,63.0,False,False
+Cucumber,108.0,253.8,31.0,False,False
+Parmesan Cheese,780.0,1128.0,79.0,False,False
+Bell Pepper,400.5,823.5,96.0,False,False
+Corn Oil,125.0,297.5,98.0,False,False
+Bell Pepper,423.0,801.0,49.0,False,False
+Canola Oil,223.1,322.0,98.0,False,False
+Digestive Biscuit,288.0,292.0,30.0,False,False
+Cream,155.0,190.0,77.0,False,False
+Apple,154.0,476.0,61.0,False,False
+Peanut Oil,84.0,240.0,30.0,False,False
+Coconut Sugar,455.0,695.0,18.0,False,False
+Tuna,1566.0,2754.0,34.0,False,False
+Spinach,153.72,327.6,29.0,False,False
+Carrot,91.5,240.0,76.0,False,False
+Sweet Potato,98.0,154.0,95.0,False,False
+Lemon,217.5,462.5,84.0,False,False
+Multigrain Bread,302.25,611.0,72.0,False,False
+Basmati Rice,244.75,560.7,4.0,False,False
+Sour Cream,116.0,436.0,85.0,False,False
+Egg (Chicken),12.6,16.2,17.0,False,False
+Potato,50.4,115.2,96.0,False,False
+Onion,148.0,226.0,24.0,False,False
+Short Grain Rice,66.0,111.0,46.0,False,False
+Egg (Chicken),16.6,25.2,68.0,False,False
+Wild Rice,320.0,1120.0,80.0,False,False
+Apple,294.0,574.0,84.0,False,False
+Plum,88.0,376.0,39.0,False,False
+Peas,300.0,306.0,70.0,False,False
+Cheddar Cheese,324.0,765.0,84.0,False,False
+Halibut,280.0,1580.0,94.0,False,False
+White Sugar,76.0,110.0,47.0,False,False
+Eggplant,291.0,531.0,90.0,False,False
+Green Tea,512.0,736.0,52.0,False,False
+Lime,26.6,62.7,84.0,False,False
+Avocado Oil,240.0,510.0,1.0,False,False
+Tilapia,700.0,847.0,79.0,False,False
+Jasmine Rice,294.5,750.5,25.0,False,False
+Basmati Rice,319.5,598.5,63.0,False,False
+Parmesan Cheese,456.0,1248.0,24.0,False,False
+Powdered Sugar,211.2,436.8,63.0,False,False
+Sourdough Bread,180.0,472.5,29.0,False,False
+Spinach,220.0,262.5,21.0,False,False
+Cheddar Cheese,540.0,1341.0,63.0,False,False
+Cabbage,84.6,95.4,71.0,False,False
+Avocado Oil,300.0,820.0,78.0,False,False
+Papaya,85.5,459.0,73.0,False,False
